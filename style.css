@@ -1,0 +1,122 @@
+/*Texto*/
+.center{
+   margin-left: 200px;
+}
+
+/*Geral color e font*/
+body{
+    background-color: rgb(240, 240, 240);
+    font-family: arial;
+    color: rgb(0, 0, 0);
+}
+
+.size{
+    font-size: 11pt;
+}
+
+li{
+    column-gap: 20px;
+}
+
+a{
+    color: rgb(0, 0, 0);
+}
+
+#container{
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "nav main main"
+    "footer footer footer"
+    ;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr auto;
+    height: 90vh;
+}
+
+header{
+    grid-area: header;
+}
+
+main{
+    grid-area: main;
+}
+
+nav{
+    grid-area: nav;
+}
+
+footer{
+    grid-area: footer;
+    padding: 10px;
+}
+
+/*text_limita*/
+.card{
+    width: 640px;
+    height: 500px;
+    color: rgb(0, 0, 0);
+    font-family: arial;
+    font-size: 11pt;
+    overflow: hidden;
+    
+}
+
+.original{
+    width: 640px;
+    height: 60px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    overflow: hidden;
+}
+
+/*For more interesting images*/
+.show{
+    width: 640px;
+    height: 360px;
+    background-size: cover;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+
+}
+
+.m41a{
+    width: 640px;
+    height: 360px;
+    background-image: url(./1imgs/m41A.png);
+    background-size: cover;
+    overflow: hidden;
+}
+
+
+/*Grid nos forms*/
+form{
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    width: 500px;
+    column-gap: 20px;
+    row-gap: 20px;
+    margin: auto;
+    margin-left: 100px;
+}
+
+/*Alocando as tags nas colunas da grade*/
+label{
+    grid-column: 1/2;
+    text-align: right;
+}
+
+/*Colocando todas as entradas e seletores nas posições devidas na grade*/
+input, select{
+    grid-column: 2/3;
+}
+
+/*AJustando*/
+fieldset{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceyRifles</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./1imgs/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="container">
+        <header>
+        </header>
+        <nav>
+        </nav>
+        <main>
+            <h1>Compre a sua agora mesmo!</h1>
+                <form action="https://reqbin.com/echo/post/form" method="post">
+                    <h2>Dados pessoais</h2>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome">
+
+                    <label for="endereço">Endereço</label>
+                    <input type="text" id="endereço" name="endereço">
+
+                    <label for="número">Número</label>
+                    <input type="text" id="número" name="número">
+
+                    <h2>Seu rifle</h2>
+                    <label for="tamanho">Pentes</label>
+                    <fieldset>
+                        <input type="radio" id="1" name="1">
+                        <label for="1">1</label>
+
+                        <input type="radio" id="2" name="2">
+                        <label for="2">2</label>
+
+                        <input type="radio" id="3" name="3">
+                        <label for="3">3</label>
+                    </fieldset>
+
+                    <label for="camo">Camo?</label>
+                    <select name="camo" id="camo">
+                        <option value="UCP">UCP</option>
+                        <option value="MARPAT">MARPAT</option>
+                        <option value="Lizard">Lizard</option>
+                        <option value="Lizard_brasileira">Lizard_brasileira</option>
+                        <option value="TAN">TAN</option>
+                    </select>
+
+                    <label for="lanca_granada">Lança granada?</label>
+                    <input type= "checkbox" name="lanca_granada" id="lanca_granada" value="lanca_granada">
+        
+
+                    <input type= "submit" value="Compre">
+                </form>
+        </main>
+        <footer class="center">
+            <a href="index.html">Voltar</a>
+        </footer>
+    </div>
+</body>
+</html>
